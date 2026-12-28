@@ -5,11 +5,13 @@ import { createHash } from 'node:crypto';
 const root = process.cwd();
 const pkg = JSON.parse(readFileSync(resolve(root, 'package.json'), 'utf8'));
 const lock = readFileSync(resolve(root, 'package-lock.json'));
-const patches = pkg.name === 'mcp-spec-migrator' || pkg.name === 'mcp-stateless-migrator'
-  ? [{ name: '@ts-morph/common', version: '0.29.0', from: '^10.0.1' }]
-  : pkg.name === 'mcp-stdio-shellguard'
-    ? [{ name: '@typescript-eslint/typescript-estree', version: '8.72.1', from: '^10.2.2' }]
-    : [];
+const patches = pkg.name === 'mcp-stateless-migrator'
+  ? [{ name: '@ts-morph/common', version: '0.30.0', from: '^11.0.1' }]
+  : pkg.name === 'mcp-spec-migrator'
+    ? [{ name: '@ts-morph/common', version: '0.29.0', from: '^10.0.1' }]
+    : pkg.name === 'mcp-stdio-shellguard'
+      ? [{ name: '@typescript-eslint/typescript-estree', version: '8.72.1', from: '^10.2.2' }]
+      : [];
 const applied = [];
 for (const patch of patches) {
   const manifestPath = resolve(root, 'node_modules', patch.name, 'package.json');

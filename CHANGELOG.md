@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Pin the reviewed minimatch 11.0.15 bundle and refresh the matching license records.
+- Update ts-morph from 28.0.0 to 29.1.0. The bundle now carries @ts-morph/common 0.30.0, brace-expansion 5.1.6 and @isaacs/nonrecursive-glob-match 1.1.11. Their license texts are unchanged and the records point to the new archives.
 
 ## [0.1.3] - 2026-11-01
 

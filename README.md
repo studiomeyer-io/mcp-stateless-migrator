@@ -31,9 +31,9 @@ Requires **Node >= 20**.
 
 Version 0.1.3 includes the dependency bundle described below.
 
-The package ships ts-morph through bundledDependencies. A root-only npm override does not constrain an installed package's dependency tree; the included closure carries the checked versions to consumers. The bundle preparation checks @ts-morph/common 0.29.0 and minimatch 11.0.15, then changes only that upstream manifest dependency range from minimatch ^10.0.1 to ^11.0.15. Third-party source files and package version numbers are unchanged.
+The package ships ts-morph through bundledDependencies. A root-only npm override does not constrain an installed package's dependency tree; the included closure carries the checked versions to consumers. The bundle preparation checks @ts-morph/common 0.30.0 and minimatch 11.0.15, then changes only that upstream manifest dependency range from minimatch ^11.0.1 to ^11.0.15. Third-party source files and package version numbers are unchanged.
 
-The measured archive is approximately **2.74 MB compressed and 15.65 MB unpacked** (decimal MB). Bundling increases download and disk use; a security update to an included dependency requires an updated package archive.
+The measured archive is approximately **2.91 MB compressed and 16.88 MB unpacked** (decimal MB). Bundling increases download and disk use; a security update to an included dependency requires an updated package archive.
 
 For maintenance, run npm ci and npm run test:consumer from the repository checkout. npm pack runs prepack automatically: it builds the package and prepares the declared bundle. The consumer check packs twice, verifies identical bytes, installs the actual archive in a fresh project, checks npm ls and both dependency audits, and exercises the installed CLI or runtime. Review dependency updates together with the locked bundle and license proofs before distributing a new archive. The archive's dist/bundled-dependencies.json records the bundle and manifest adjustments.
 
