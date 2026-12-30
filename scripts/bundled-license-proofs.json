@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "normalization": "trim and collapse Unicode whitespace; case and all non-whitespace content are exact",
   "packages": {
-    "@isaacs/nonrecursive-glob-match@1.1.11": {
+    "@isaacs/nonrecursive-glob-match@1.1.14": {
       "name": "@isaacs/nonrecursive-glob-match",
-      "version": "1.1.11",
+      "version": "1.1.14",
       "license": "BlueOak-1.0.0",
-      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.11.tgz",
-      "integrity": "sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
       "files": [
         {
           "path": "LICENSE.md",
@@ -98,12 +98,12 @@
         }
       ]
     },
-    "minimatch@11.0.15": {
+    "minimatch@11.0.31": {
       "name": "minimatch",
-      "version": "11.0.15",
+      "version": "11.0.31",
       "license": "BlueOak-1.0.0",
-      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.15.tgz",
-      "integrity": "sha512-L/XAHCdt0oIB4bHqDAg6NpWGNYJ31chVkNcTWl22hmYikJGieeRpGIYQzQ4a59mI+T7++Zyb325wA3dhB4mhAQ==",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz",
+      "integrity": "sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==",
       "files": [
         {
           "path": "LICENSE.md",
