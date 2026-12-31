@@ -29,7 +29,7 @@ Requires **Node >= 20**.
 
 ## Package contents and maintenance
 
-Version 0.1.3 includes the dependency bundle described below.
+Version 0.1.4 includes the dependency bundle described below.
 
 The package ships ts-morph through bundledDependencies. A root-only npm override does not constrain an installed package's dependency tree; the included closure carries the checked versions to consumers. The bundle preparation checks @ts-morph/common 0.30.0 and minimatch 11.0.31, then changes only that upstream manifest dependency range from minimatch ^11.0.1 to ^11.0.31. Third-party source files and package version numbers are unchanged.
 
